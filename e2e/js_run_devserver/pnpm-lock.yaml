@@ -4,19 +4,16 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-importers:
-
-  .:
-    devDependencies:
-      '@bazel/ibazel':
-        specifier: 0.16.2
-        version: 0.16.2
-      chalk:
-        specifier: 4.1.2
-        version: 4.1.2
-      http-server:
-        specifier: 14.1.1
-        version: 14.1.1
+devDependencies:
+  '@bazel/ibazel':
+    specifier: 0.16.2
+    version: 0.16.2
+  chalk:
+    specifier: 4.1.2
+    version: 4.1.2
+  http-server:
+    specifier: 14.1.1
+    version: 14.1.1
 
 packages:
 
