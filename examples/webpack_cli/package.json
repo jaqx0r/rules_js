@@ -4,7 +4,7 @@
     "dependencies": {
         "@vanilla-extract/css": "1.9.2",
         "css-loader": "6.7.3",
-        "mathjs": "11.4.0"
+        "mathjs": "15.2.0"
     },
     "devDependencies": {
         "@vanilla-extract/webpack-plugin": "2.2.0",
